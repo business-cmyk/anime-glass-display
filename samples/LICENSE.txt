@@ -1,0 +1,15 @@
+Display calibration video and sound
+
+Created for Anime Glass on 5 December 2026 using FFmpeg testsrc2 and sine
+sources. This is synthetic calibration media, not a Crunchyroll title or anime.
+
+To the extent this generated test pattern, tone, and accompanying authored
+materials carry copyright, their author dedicates them to the public domain
+under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+This dedication does not affect FFmpeg's own software licenses.
+
+Video: moving 240x136 test pattern, 10 fps, H.264 Constrained Baseline.
+Audio: 660 Hz tone, AAC stereo, 24 kHz, approximately 24 kbps.
+Duration: 10 seconds. A browser playing this file does not establish physical
+glasses audio routing or protected-content/DRM support.
